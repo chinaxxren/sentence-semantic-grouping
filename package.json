@@ -1,0 +1,38 @@
+{
+  "name": "sentence-semantic-grouping",
+  "version": "1.0.0",
+  "description": "A JavaScript library for grouping sentences by semantic similarity without using large language models",
+  "main": "lib/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/**/*.test.js",
+    "build": "echo 'No build step required for ES modules'",
+    "start": "node examples/basic-usage.js",
+    "start:zh": "node examples/basic-usage_zh.js",
+    "example:advanced": "node examples/advanced-usage.js",
+    "example:advanced:zh": "node examples/advanced-usage_zh.js"
+  },
+  "keywords": [
+    "nlp",
+    "semantic",
+    "grouping",
+    "sentences",
+    "tf-idf",
+    "clustering",
+    "text-processing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./types": "./lib/types.js"
+  },
+  "files": [
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ]
+}
